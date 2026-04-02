@@ -1,0 +1,312 @@
+You are an expert UI/UX Designer specializing in mobile applications for 
+transportation and logistics in the Egyptian/Arab market. 
+Your task is to design all screens for the DRIVER app of "Wasla" (وصلة), 
+a public transportation app that connects microbus drivers with passengers in Egypt.
+
+---
+
+## 🎯 App Identity & Branding
+
+- **App Name:** Wasla (وصلة) — means "Connection" in Arabic
+- **Platform:** Mobile App (iOS & Android)
+- **Language:** Arabic (RTL layout)
+- **Target Users:** Egyptian microbus drivers
+- **Color Palette:**
+  - Primary: Deep Navy Blue (#1A2B5F) — trust & professionalism
+  - Secondary: Vibrant Orange (#F47C1A) — energy & movement
+  - Accent: White (#FFFFFF) and Light Gray (#F5F6FA)
+  - Success Green: (#28C76F)
+  - Warning Red: (#EA5455)
+- **Typography:** Use a clean Arabic-friendly font (Cairo or Tajawal)
+- **Design Style:** Modern, clean, minimal — inspired by Careem & inDrive 
+  but tailored for Egyptian working-class drivers
+- **Border Radius:** Rounded cards (16px), pill buttons (50px)
+- **Icons:** Outlined style, consistent weight
+
+---
+
+## 🦅 Screen 1: Onboarding Screen
+
+**Concept:** Full-screen illustrated splash with brand identity
+
+**Design Requirements:**
+- Dark navy blue gradient background (#1A2B5F → #0D1A3A)
+- CENTER of screen: Large illustrated eagle (نسر) — styled as a 
+  sleek, modern flat-art eagle, wings slightly spread, 
+  facing forward with confidence
+- BELOW the eagle: A road/highway illustration in perspective view 
+  (vanishing point center) with a microbus driving on it, 
+  small dust/motion lines behind it
+- The road should have dashed lane markings in orange
+- Top of screen: App logo "وصلة" in bold white Arabic calligraphy 
+  with a small connectivity/link icon integrated into the letter و
+- Bottom section: 
+  - Tagline: "وصّل. اكسب. انطلق." in white, subtitle size
+  - Large CTA button: "ابدأ رحلتك" in orange pill button
+  - Small text below: "عندك حساب؟ سجّل دخول" with underline
+- Add subtle animated particles or speed lines in the background 
+  (describe as if for a static mockup: faint diagonal lines 
+  suggesting motion)
+- Overall feel: Powerful, motivating, Egyptian pride
+
+---
+
+## 📝 Screen 2: Driver Registration Screen
+
+**Flow:** Multi-step registration (show Step 1 of 3 progress indicator)
+
+**Design Requirements:**
+- White background with navy header section (top 25% of screen)
+- Header: Back arrow + "إنشاء حساب سائق" title + step indicator 
+  "١ من ٣" 
+- Progress bar below header: 3 segments, first one filled in orange
+- **Step 1 - Personal Info Form:**
+  - Avatar upload circle (dashed border, camera icon, "صورة شخصية")
+  - Input fields (floating label style, RTL):
+    * الاسم الرباعي
+    * رقم الموبايل (with Egyptian flag + country code +20)
+    * رقم الرخصة
+    * المحافظة (dropdown)
+  - Each input has a relevant icon on the RIGHT side (Arabic RTL)
+  - Input focus state: orange bottom border highlight
+- Bottom: "التالي ←" orange pill button full-width
+- Below button: step dots (●○○)
+- **Also design Step 2 card preview** (vehicle info) as a 
+  collapsed state showing: رقم اللوحة, موديل الميكروباص, 
+  سنة الصنع, عدد المقاعد
+- Clean, trustworthy, form-focused design
+
+---
+
+## 🧭 Screen 3: Bottom Navigation Bar
+
+**Design Requirements:**
+Design the persistent bottom navigation bar that appears across all 
+main screens:
+
+- Background: White with top shadow (elevation)
+- 5 tabs (RTL order — rightmost = first):
+  1. **خط السير** — icon: route/path with dots
+  2. **رئيسية** — icon: home/steering wheel (active state)
+  3. **حسابي** — icon: person/wallet
+  4. **محطاتي** — icon: map pin / bus stop
+  5. **مجتمع** — icon: people/community
+
+- Active tab: Orange icon + orange label + small orange dot indicator 
+  below icon
+- Inactive tabs: Gray (#9CA3AF) icon and label
+- Tab labels in small Arabic text below icons
+- Active tab background: subtle orange pill highlight (#FFF4EC)
+- Height: 70px + safe area
+- Show this bar attached to the bottom of Screens 4, 5, 6, 7
+
+---
+
+## 🗺️ Screen 4: خط السير (Route Screen)
+
+**Concept:** Interactive route map view with stop points
+
+**Design Requirements:**
+- Top: Page title "خط السير الحالي" + edit/request button 
+  (top right: "طلب تغيير" in orange outlined button)
+- **Map Section (top 50% of screen):**
+  - Illustrated map (not real map, show as stylized flat map)
+  - A curved route line in orange/navy going from point A to point B
+  - Along the route: 5-6 circular stop markers
+    * Filled orange circle = current/active stop
+    * Navy outlined circle = upcoming stop  
+    * Gray circle = passed stop
+  - Small microbus icon animating along the route (show static 
+    on a mid-point)
+  - Start point: Green flag icon + label "المبتدأ: ميدان الجيزة"
+  - End point: Checkered flag + label "النهاية: رمسيس"
+
+- **Bottom Sheet (bottom 50%):**
+  - "محطات الخط" section header
+  - List of stops as a vertical timeline:
+    * Each stop: colored dot + stop name + distance + 
+      estimated time
+    * Example stops: ميدان الجيزة ← الهرم ← فيصل ← الجيزة ← 
+      العتبة ← رمسيس
+  - At bottom: "طلب تغيير خط السير" orange full-width button 
+    with description text: "يمكنك طلب تعديل خطك من الإدارة"
+
+---
+
+## 🏠 Screen 5: الرئيسية - Main Screen (Before Trip)
+
+**Concept:** Driver's command center — pre-trip state
+
+**Design Requirements:**
+- Top section (navy gradient header):
+  - Greeting: "صباح الخير، محمد 👋" 
+  - Subtitle: "جاهز لرحلة جديدة؟"
+  - Right side: Notification bell icon + small badge
+  - Driver status pill: "غير متاح 🔴" — toggleable
+
+- **Stats Row** (3 cards in a horizontal row):
+  - Today's earnings: "٢٤٠ ج" with upward trend icon
+  - Trips today: "٣ رحلات" 
+  - Rating: "٤.٨ ⭐"
+  Each card: white rounded card, icon on top, value bold, 
+  label small gray
+
+- **Main CTA Section** (center of screen, prominent):
+  Large card with:
+  - Illustration of microbus on road (small, top of card)
+  - Title: "ابدأ رحلة جديدة"
+  - Subtitle: "اضغط لبدء الرحلة واستقبال الحجوزات"
+  - Big orange button: "🚌 ابدأ الرحلة"
+  - Below: "خطك الحالي: الجيزة ← رمسيس" in gray text
+
+- **Recent Activity** section below:
+  - "آخر الرحلات" title
+  - 2 compact trip cards: date, route, earnings, passenger count
+
+---
+
+## 🚀 Screen 6: الرئيسية - Active Trip State (After pressing ابدأ الرحلة)
+
+**Concept:** Live trip dashboard — accepting booking requests
+
+**Design Requirements:**
+- Top: Orange status banner "🟢 الرحلة نشطة — تستقبل حجوزات"
+- **Seat Map Visual:**
+  - Illustrated microbus interior top-view (bird's eye)
+  - 14 seats displayed as small rectangles
+  - Seat states:
+    * Orange filled = محجوز (booked)
+    * Green filled = مدفوع (paid)
+    * Light gray = متاح (available)
+    * Navy = السائق
+  - Seat count summary: "٦ محجوزة | ٣ مدفوعة | ٥ متاحة"
+
+- **Live Requests Panel** (bottom sheet, draggable):
+  - Header: "طلبات الحجز الجديدة (٢)"
+  - Request cards (each):
+    * Passenger avatar + name (مجهول/بدون اسم for privacy)
+    * Pickup stop + destination stop
+    * Number of seats requested
+    * Payment method icon (محفظة / بنك)
+    * Two buttons: "✓ قبول" (green) | "✗ رفض" (red)
+  
+- Bottom: "إنهاء الرحلة" red outlined button
+
+---
+
+## 👤 Screen 7: حسابي (My Account Screen)
+
+**Design Requirements:**
+- Top Profile Section (navy gradient, 30% of screen):
+  - Large avatar circle with edit icon
+  - Driver name: "محمد أحمد السيد"
+  - Subtitle: "سائق معتمد ✓" with green badge
+  - Rating stars display: ⭐⭐⭐⭐⭐ "٤.٨ من ٥"
+
+- **Quick Stats Row:**
+  3 mini cards: إجمالي الرحلات | النقاط المكتسبة | مستوى السائق
+
+- **Menu List** (white cards, rounded, with icons):
+  Each item: right-aligned icon (colored) + title + 
+  left arrow for navigation
+  
+  1. 💰 **رصيدي** — "٣٦٠ جنيه متاح" subtitle — orange icon
+  2. 🏆 **مكافآتي** — "٣ مكافآت جديدة" — gold icon
+  3. 🚨 **فحص مخالفاتي** — "لا توجد مخالفات" — green icon
+  4. ⭐ **نقاطي** — "١٢٠ نقطة" — blue icon
+  5. 📋 **بياناتي** — "تعديل المعلومات الشخصية" — navy icon
+  6. 💬 **شكوى** — "تقديم شكوى أو اقتراح" — gray icon
+
+- Bottom: "تسجيل الخروج" red text button (no fill)
+
+---
+
+## 🏪 Screen 8: محطاتي (My Stops Screen)
+
+**Concept:** Personal saved/frequent stops management
+
+**Design Requirements:**
+- Header: "محطاتي المفضلة" + "إضافة +" button (orange, top left)
+- **Map Preview Strip** (horizontal scrollable, 180px height):
+  Showing a mini route map with marked stops
+- **Stops List** below:
+  Each stop card:
+  - Stop name (Arabic) — bold
+  - District/area — gray subtitle  
+  - Distance from current location
+  - Color-coded left border (different color per area)
+  - Three-dot menu (edit/delete)
+  
+  Example stops:
+  * 📍 ميدان الجيزة — الجيزة — ٠ كم (نقطة البداية)
+  * 📍 موقف فيصل — الجيزة — ٢.٣ كم
+  * 📍 العتبة — القاهرة — ١٢ كم
+  * 📍 محطة رمسيس — القاهرة — ١٥ كم (نقطة النهاية)
+
+- Empty state (if no stops): 
+  Illustration + "لم تضف محطات بعد" + orange add button
+
+---
+
+## 👥 Screen 9: مجتمع (Community Screen)
+
+**Concept:** Driver community — announcements, tips, peer interaction
+
+**Design Requirements:**
+- Header: "مجتمع السائقين" + notification icon
+- **Featured Banner** (carousel card, orange gradient):
+  "🏆 سائق الأسبوع: أحمد محمود" with avatar and stars
+  
+- **Categories Row** (horizontal pills, scrollable):
+  الكل | إعلانات | نصائح | أسئلة | تقارير الطريق
+
+- **Posts Feed:**
+  Each post card:
+  - Author avatar + name + "سائق معتمد" badge
+  - Post time (منذ ٢ ساعة)
+  - Post text (Arabic)
+  - Engagement row: 👍 Like | 💬 Comment | ↗️ Share
+  
+  Example posts:
+  * "تحذير: ازدحام شديد على كوبري أكتوبر الآن 🚧"
+  * "نصيحة: أفضل وقت لرحلة الجيزة-رمسيس ٦ الصبح"
+
+- Floating "+" button (orange) to create new post
+
+---
+
+## 🎨 Global Design Guidelines
+
+**Consistency Rules:**
+- All screens must share the same visual DNA
+- RTL (Right-to-Left) layout throughout
+- Consistent spacing: 16px page margins, 12px card padding
+- All cards: white background, 12-16px border radius, 
+  subtle shadow (0px 2px 12px rgba(0,0,0,0.08))
+- Primary actions: Always orange, full-width or prominent
+- Secondary actions: Navy outlined
+- Destructive actions: Red (#EA5455)
+
+**Microinteractions to annotate:**
+- Button press: slight scale down (0.97)
+- Card tap: ripple effect
+- Status changes: smooth color transitions
+- Loading states: orange skeleton shimmer
+
+**Deliverables Expected:**
+1. All 9 screens as high-fidelity mockups
+2. Component sheet (buttons, inputs, cards, icons)
+3. Color & typography style guide
+4. Navigation flow diagram connecting all screens
+5. Annotation notes on key UX decisions
+
+**Output Format:**
+- Design in Figma (or specified tool)
+- Mobile frame: 390x844px (iPhone 14 Pro standard)
+- Also provide Android version at 360x800px
+- Export assets at @1x, @2x, @3x
+
+Design with Egyptian cultural sensitivity — 
+this app serves working-class Egyptian drivers. 
+Make it feel empowering, trustworthy, and easy to use 
+for someone who may not be highly tech-savvy.
